@@ -36,7 +36,6 @@ img {
 
 .list {
     margin-bottom: 40px;
-    border-bottom: solid #D9D9D9 1px;
 }
 
 h1 {
@@ -105,4 +104,23 @@ a {
 
 .laranja {
     color: #E95E10;
+}
+
+.rodape {
+    border-top: solid #D9D9D9 1px;
+    padding-top: 40px;
+    text-align: center;
+    color: #1B1B1B;
+}
+
+footer {
+    color: #1B1B1B;
+    text-align: center;
+    font-size: 16px;
+    padding-bottom: 48px;
+    padding-top: 48px;
+}
+
+footer img {
+    vertical-align: middle;
 }
